@@ -5,6 +5,8 @@ Fără abonament, fără limită de facturi, fără cont la noi.
 
 **[⬇ Descarcă Facturescu 1.0.0 de pe antreprenorilor.ro/facturescu](https://antreprenorilor.ro/facturescu)**
 
+> Facturescu este construit de **[Antreprenorilor.ro](https://antreprenorilor.ro)** — programe, automatizări, CRM și agenți AI pentru firmele care vor să se digitalizeze. Vezi [toate soluțiile](https://antreprenorilor.ro/solutii) și [proiectele lansate](https://antreprenorilor.ro/proiecte).
+
 | Sistem | Fișier | Cerințe |
 |---|---|---|
 | Windows | `Facturescu-Setup-1.0.0.exe` (≈ 84 MB) | Windows 10 sau 11, 64 de biți. Nu cere drepturi de administrator. |
@@ -91,6 +93,9 @@ Facturescu arată ce construim la [Antreprenorilor.ro](https://antreprenorilor.r
 
 - Telefon: **0730 611 464**
 - E-mail: **alexandru@antreprenorilor.ro**
+- [Soluții pentru digitalizarea firmei](https://antreprenorilor.ro/solutii)
+- [Proiecte realizate](https://antreprenorilor.ro/proiecte)
+- [Diagnostic gratuit al firmei tale](https://antreprenorilor.ro/diagnostic)
 - [antreprenorilor.ro/contact](https://antreprenorilor.ro/contact)
 
 ---
@@ -102,6 +107,8 @@ Facturescu arată ce construim la [Antreprenorilor.ro](https://antreprenorilor.r
 Features: invoices and credit notes (21%, 11%, 0% VAT, cash-basis VAT), company data pulled from ANAF by tax ID, pre-issue validation with the official ANAF validator, automatic e-Factura submission with status checks every 15 minutes, supplier invoices imported from SPV, receipts, monthly accountant export (ZIP with Excel registers), three invoice templates, multiple companies, daily backup.
 
 Download: **[antreprenorilor.ro/facturescu](https://antreprenorilor.ro/facturescu)** · Windows 10/11 64-bit, macOS on Apple silicon and Intel · [Terms of use](https://antreprenorilor.ro/facturescu/termeni)
+
+Built by **[Antreprenorilor.ro](https://antreprenorilor.ro/en)** — custom software, automations, CRM and AI agents for companies going digital. See our [solutions](https://antreprenorilor.ro/en/solutions), [projects](https://antreprenorilor.ro/en/projects) or get a [free assessment](https://antreprenorilor.ro/en/free-assessment).
 
 ---
 
