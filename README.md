@@ -3,15 +3,19 @@
 **Program de facturare gratuit pentru Windows și Mac, care trimite facturile în RO e-Factura direct din SPV-ul firmei tale.**
 Fără abonament, fără limită de facturi, fără cont la noi.
 
-**[⬇ Descarcă Facturescu 1.0.0 de pe antreprenorilor.ro/facturescu](https://antreprenorilor.ro/facturescu)**
+**⬇ Descarcă Facturescu 1.1.0:** [Windows](https://github.com/serbanalexandruionut/facturescu/raw/main/descarcare/Facturescu-Setup-1.1.0.exe) · [Mac Apple](https://github.com/serbanalexandruionut/facturescu/raw/main/descarcare/Facturescu-1.1.0-mac-apple.zip) · [Mac Intel](https://github.com/serbanalexandruionut/facturescu/raw/main/descarcare/Facturescu-1.1.0-mac-intel.zip)
+
+Pagina programului: **[antreprenorilor.ro/facturescu](https://antreprenorilor.ro/facturescu)**
+
+**Nou în 1.1.0:** schimb de facturi cu SmartBill, Oblio, Saga și WinMentor.
 
 > Facturescu este construit de **[Antreprenorilor.ro](https://antreprenorilor.ro)** — programe, automatizări, CRM și agenți AI pentru firmele care vor să se digitalizeze. Vezi [toate soluțiile](https://antreprenorilor.ro/solutii) și [proiectele lansate](https://antreprenorilor.ro/proiecte).
 
 | Sistem | Fișier | Cerințe |
 |---|---|---|
-| Windows | `Facturescu-Setup-1.0.0.exe` (≈ 84 MB) | Windows 10 sau 11, 64 de biți. Nu cere drepturi de administrator. |
-| Mac cu procesor Apple | `Facturescu-1.0.0-mac-apple.zip` (≈ 99 MB) | Apple M1, M2, M3, M4 |
-| Mac cu procesor Intel | `Facturescu-1.0.0-mac-intel.zip` (≈ 105 MB) | Mac Intel |
+| Windows | `Facturescu-Setup-1.1.0.exe` (≈ 84 MB) | Windows 10 sau 11, 64 de biți. Nu cere drepturi de administrator. |
+| Mac cu procesor Apple | `Facturescu-1.1.0-mac-apple.zip` (≈ 99 MB) | Apple M1, M2, M3, M4 |
+| Mac cu procesor Intel | `Facturescu-1.1.0-mac-intel.zip` (≈ 105 MB) | Mac Intel |
 
 ---
 
@@ -35,6 +39,20 @@ Facturescu trimite factura automat în SPV la emitere și îți arată starea ei
 - starea facturilor verificată la fiecare 15 minute;
 - arhiva semnată de ANAF păstrată pe calculator;
 - facturile primite de la furnizori aduse din SPV, cu PDF și XML, păstrate și după cele 60 de zile cât le ține SPV-ul.
+
+**Integrări cu SmartBill, Oblio, Saga și WinMentor**
+
+| Program | Preia facturi | Trimite facturi |
+|---|---|---|
+| Oblio | direct din cont, cu produse și încasări | direct, cu aceeași serie și același număr |
+| SmartBill | din SPV sau din fișiere | direct, ca ciorne |
+| Saga C. | din SPV sau din fișiere | fișiere XML pentru Import date |
+| Saga Web | din SPV sau din fișiere | direct, cu cheie de acces |
+| WinMentor | din SPV sau din fișiere | fișiere text pentru Import date din alte aplicații |
+
+- din SPV se preiau facturile emise în ultimele 60 de zile, indiferent din ce program au plecat;
+- facturile preluate nu se trimit din nou la ANAF și nu se dublează;
+- integrările sunt noi: începe cu o singură factură și verific-o în celălalt program, iar în Saga și WinMentor fă întâi o salvare a bazei de date.
 
 **Încasări și contabilitate**
 - chitanțe legate de facturi, cu suma scrisă în litere;
@@ -67,7 +85,7 @@ Programul te ghidează pas cu pas.
 
 ## Instalare
 
-**Windows** — rulezi `Facturescu-Setup-1.0.0.exe`. Dacă apare avertismentul SmartScreen, apeși **Mai multe informații → Rulează oricum**. Apare pentru că programul de instalare este nou.
+**Windows** — rulezi `Facturescu-Setup-1.1.0.exe`. Dacă apare avertismentul SmartScreen, apeși **Mai multe informații → Rulează oricum**. Apare pentru că programul de instalare este nou.
 
 **Mac** — dezarhivezi fișierul potrivit procesorului și tragi Facturescu în **Aplicații**. La prima pornire: clic dreapta → **Deschide** → confirmi. Pe versiunile noi de macOS: **Setări sistem → Confidențialitate și securitate → Deschide oricum**.
 
@@ -76,12 +94,12 @@ Programul te ghidează pas cu pas.
 Sumele de control SHA-256 sunt în [`descarcare/SHA256SUMS.txt`](descarcare/SHA256SUMS.txt):
 
 ```
-56342aa8d4bceb6d1e14f10e9e397bd68ddbb25f56a9d5da8e0aad4909f9d8bf  Facturescu-1.0.0-mac-apple.zip
-b26859f5b27148dbdad9bb85a062e18e10f1aefbec072a573d51e53828818523  Facturescu-1.0.0-mac-intel.zip
-0e7698f7601945cb73f9bf8d52dbff99a274c499580ca3e0b5a77a838df47237  Facturescu-Setup-1.0.0.exe
+abf66510a6650b831805829b700ec8b146d6f4036cebfd3463333e8636119d88  Facturescu-1.1.0-mac-apple.zip
+84110d2228a27fa1172df8977d134766a0f1bcaa5b73d58be4e12e8d79b09302  Facturescu-1.1.0-mac-intel.zip
+20fe83e7d580f17a987140a98c719f9aae05cde05cf312b71f79cfb1debffbbb  Facturescu-Setup-1.1.0.exe
 ```
 
-Mac: `shasum -a 256 Facturescu-1.0.0-mac-apple.zip` · Windows (PowerShell): `Get-FileHash .\Facturescu-Setup-1.0.0.exe`
+Mac: `shasum -a 256 Facturescu-1.1.0-mac-apple.zip` · Windows (PowerShell): `Get-FileHash .\Facturescu-Setup-1.1.0.exe`
 
 ## Termeni de utilizare
 
@@ -104,7 +122,7 @@ Facturescu arată ce construim la [Antreprenorilor.ro](https://antreprenorilor.r
 
 **Facturescu** is a free invoicing app for Windows and macOS that sends invoices to Romania's **RO e-Factura** system directly from your company's own SPV account. No subscription, no invoice limit, no account with us. Invoices never pass through our servers; all data stays on your computer.
 
-Features: invoices and credit notes (21%, 11%, 0% VAT, cash-basis VAT), company data pulled from ANAF by tax ID, pre-issue validation with the official ANAF validator, automatic e-Factura submission with status checks every 15 minutes, supplier invoices imported from SPV, receipts, monthly accountant export (ZIP with Excel registers), three invoice templates, multiple companies, daily backup.
+Features: invoices and credit notes (21%, 11%, 0% VAT, cash-basis VAT), company data pulled from ANAF by tax ID, pre-issue validation with the official ANAF validator, automatic e-Factura submission with status checks every 15 minutes, supplier invoices imported from SPV, invoice exchange with SmartBill, Oblio, Saga and WinMentor, receipts, monthly accountant export (ZIP with Excel registers), three invoice templates, multiple companies, daily backup.
 
 Download: **[antreprenorilor.ro/facturescu](https://antreprenorilor.ro/facturescu)** · Windows 10/11 64-bit, macOS on Apple silicon and Intel · [Terms of use](https://antreprenorilor.ro/facturescu/termeni)
 
