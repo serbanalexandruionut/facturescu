@@ -1,3 +1,6 @@
+9fa305c876368bbc83954833c8067a6cebc51c9187a0b39ac1980b02d1be3f71  Facturescu-1.2.0-mac-apple.zip
+c2154e872f2a56c5d2d1f3b242dec2ace421faef954bb93e8abfbda5ba804c1f  Facturescu-1.2.0-mac-intel.zip
+ea1f8c6cf5350277b2dbfe75d6d41461da64dbfd6f02f63f4120eac93dd623be  Facturescu-Setup-1.2.0.exe
 abf66510a6650b831805829b700ec8b146d6f4036cebfd3463333e8636119d88  Facturescu-1.1.0-mac-apple.zip
 84110d2228a27fa1172df8977d134766a0f1bcaa5b73d58be4e12e8d79b09302  Facturescu-1.1.0-mac-intel.zip
 20fe83e7d580f17a987140a98c719f9aae05cde05cf312b71f79cfb1debffbbb  Facturescu-Setup-1.1.0.exe
